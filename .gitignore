@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# raw datasets are not tracked; place them in data/
+data/*.xlsx
